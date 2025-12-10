@@ -1,0 +1,6 @@
+@RagChatApi_HostAddress = http://localhost:5289
+
+GET {{RagChatApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
